@@ -1,0 +1,10 @@
+[
+  {"isin": "SAMPLE-GSEC-2033", "issue_date": "2023-04-07", "maturity_date": "2033-04-07", "coupon_rate": 0.0718, "frequency": 2, "day_count": "30/360", "business_day": "FOLLOWING"},
+  {"isin": "SAMPLE-NCD-2030", "issue_date": "2025-01-31", "maturity_date": "2030-01-31", "coupon_rate": 0.0925, "frequency": 1, "day_count": "ACT/365F", "business_day": "MODIFIED_FOLLOWING", "holidays": ["2026-01-26", "2027-01-26", "2028-01-26"]},
+  {"isin": "SAMPLE-UST-2034", "issue_date": "2024-02-15", "maturity_date": "2034-02-15", "coupon_rate": 0.04125, "frequency": 2, "day_count": "ACT/ACT ICMA", "business_day": "FOLLOWING"},
+  {"isin": "SAMPLE-EUR-2029", "issue_date": "2022-06-30", "maturity_date": "2029-06-30", "coupon_rate": 0.0275, "frequency": 1, "day_count": "30E/360", "business_day": "MODIFIED_FOLLOWING", "eom": true},
+  {"isin": "SAMPLE-STEPUP-2028", "issue_date": "2025-03-15", "maturity_date": "2028-03-15", "coupon_steps": [["2025-03-15", 0.08], ["2026-03-15", 0.09], ["2027-03-15", 0.10]], "frequency": 4, "day_count": "ACT/360", "business_day": "MODIFIED_FOLLOWING"},
+  {"isin": "SAMPLE-AMORT-2031", "issue_date": "2024-09-30", "maturity_date": "2031-09-30", "coupon_rate": 0.0850, "frequency": 2, "day_count": "ACT/ACT ISDA", "business_day": "FOLLOWING", "amortization": [["2028-09-30", 0.25], ["2029-09-30", 0.25], ["2030-09-30", 0.25]]},
+  {"isin": "SAMPLE-ZERO-2027", "issue_date": "2026-03-01", "maturity_date": "2027-03-01", "frequency": 0, "day_count": "ACT/365F", "business_day": "FOLLOWING", "yield_frequency": 1},
+  {"isin": "SAMPLE-STUB-2032-LEAP", "issue_date": "2026-01-10", "maturity_date": "2032-02-29", "coupon_rate": 0.0675, "frequency": 2, "day_count": "ACT/ACT ICMA", "business_day": "MODIFIED_FOLLOWING", "eom": true}
+]
