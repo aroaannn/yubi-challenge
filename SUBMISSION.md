@@ -1,6 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** [Aroan Victor]
-**Roll Number:** [23BCE11619]
+**Candidate Name:** Aroan Victor
+**Roll Number:** 23BCE11619
+**GitHub Repository Link:** https://github.com/aroaannn/yubi-challenge
+**Target Commit Hash:** 621eae5c9578025251647ea6a9de544f4ecb511e
 
 ## 1. Problem Definition
 Price fixed-income instruments from term sheets deterministically and to high precision: schedule generation, day-count fractions, business-day rolls, step-up and amortising cash flows, yield↔price conversion, risk (duration, convexity, DV01), curve-based valuation, and price elasticity of demand — at high throughput, with bit-reproducible output.
