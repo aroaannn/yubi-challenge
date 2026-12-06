@@ -2,7 +2,7 @@
 **Candidate Name:** Aroan Victor
 **Institution & Roll Identifier:** Vellore Institute of Technolopgy | 23BCE11619
 **GitHub Repository Link:** https://github.com/aroaannn/yubi-challenge
-**Target Commit Hash:** 621eae5c9578025251647ea6a9de544f4ecb511e
+**Target Commit Hash:** 49dc075ac5dd0d36b971d2d7dfc9a2fec59620d7
 
 ## 1. Problem Definition
 Price fixed-income instruments from term sheets deterministically and to high precision: schedule generation, day-count fractions, business-day rolls, step-up and amortising cash flows, yield↔price conversion, risk (duration, convexity, DV01), curve-based valuation, and price elasticity of demand — at high throughput, with bit-reproducible output.
